@@ -1,2 +1,2 @@
-# in_a_pinch
-A repository for In a Pinch, a short flash game I made for my programming final.
+#Copyright (C) 2025, Lumes & Co.
+This game may not be copied, duplicated, or distributed without the consent of Lumes & Co.
